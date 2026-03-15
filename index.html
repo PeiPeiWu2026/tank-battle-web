@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>坦克遊戲 - 線上坦克大戰小遊戲</title>
+    <meta
+      name="description"
+      content="免費線上坦克遊戲，使用鍵盤方向鍵或 WASD 操控坦克，在迷宮地圖中與敵人對戰、閃避子彈。免安裝、打開就能玩。"
+    />
+    <meta name="keywords" content="坦克遊戲, 線上坦克遊戲, 坦克大戰, 小遊戲, 戰車遊戲" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="dot"></div>
+          <div>
+            <div class="title">坦克遊戲：迷宮坦克大戰</div>
+            <div class="subtitle">
+              這是一款免費線上坦克遊戲：WASD / 方向鍵移動，空白鍵射擊敵人，R 重開下一局。
+            </div>
+          </div>
+        </div>
+        <div class="hud">
+          <div class="chip">分數 <span id="score">0</span></div>
+          <div class="chip">生命 <span id="lives">3</span></div>
+          <div class="chip">敵人 <span id="enemies">0</span></div>
+          <button id="btnPause" class="btn" type="button" aria-pressed="false">暫停</button>
+          <button id="btnFullscreen" class="btn" type="button">全螢幕</button>
+        </div>
+      </header>
+
+      <main class="stage">
+        <canvas id="game" width="960" height="540" aria-label="坦克大戰遊戲畫面"></canvas>
+        <div id="overlay" class="overlay" hidden>
+          <div class="panel">
+            <div id="overlayTitle" class="overlayTitle">暫停</div>
+            <div id="overlayBody" class="overlayBody">按下 P 或點擊暫停按鈕繼續</div>
+            <div class="overlayActions">
+              <button id="btnResume" class="btn primary" type="button">繼續</button>
+              <button id="btnRestart" class="btn" type="button">重開 (R)</button>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <div class="help">
+          <span class="kbd">W</span><span class="kbd">A</span><span class="kbd">S</span><span class="kbd">D</span> /
+          <span class="kbd">↑</span><span class="kbd">←</span><span class="kbd">↓</span><span class="kbd">→</span> 移動
+          <span class="sep">·</span>
+          <span class="kbd">Space</span> 射擊
+          <span class="sep">·</span>
+          <span class="kbd">P</span> 暫停
+          <span class="sep">·</span>
+          <span class="kbd">R</span> 重開
+        </div>
+      </footer>
+    </div>
+
+    <script src="./game.js"></script>
+  </body>
+</html>
